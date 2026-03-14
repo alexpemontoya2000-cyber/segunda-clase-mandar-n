@@ -534,22 +534,22 @@ export default function App() {
         <div className="header">
           <div className="header-eyebrow">Sinología · Clase Magistral · Sesión Activa</div>
           <h1>汉语 <span>学习</span> Dashboard</h1>
-          <p className="header-sub">De tus notas de cuaderno a un sistema de estudio de verdad</p>
+          <p className="header-sub">Notas de la clase</p>
         </div>
 
-        {/* ── 01: LABORATORIO FONÉTICO ── */}
+        {/* ── 01: PRIMERA EXPLICACION ── */}
         <div className="section">
           <div className="section-label">
             <span className="num">01</span>
-            <h2>Laboratorio Fonético</h2>
+            <h2>PRIMERA EXPLICACION</h2>
             <span className="icon">🔊</span>
           </div>
           <div className="divider" />
 
           <div className="card card-gold">
-            <h3>⚡ La Regla de Oro que nadie te dice</h3>
+            <h3>⚡ Regla de Oro</h3>
             <div className="rule-box">
-              La <strong>H</strong> en chino no es muda. Se pronuncia exactamente como nuestra <strong>J</strong> castellana — fuerte, gutural, desde la garganta. Cuando veas "hàn yǔ", lo pronuncias <strong>"jan yú"</strong>. Sin excepciones.
+              La <strong>H</strong> en chino no es muda. Se pronuncia exactamente como nuestra <strong>J</strong> castellana — fuerte, gutural, desde la garganta. Cuando veas "hàn yǔ", lo pronuncias <strong>"jan yú"</strong>.
             </div>
             <div className="rule-box">
               La <strong>X</strong> suena como nuestra <strong>S</strong> suave. Y la <strong>Q</strong> suena como <strong>"ch"</strong> pero con los labios más extendidos, como si sonrieras mientras la pronuncias.
@@ -567,7 +567,7 @@ export default function App() {
           </div>
 
           <div className="card">
-            <h3>📊 Decodificador de los 4 Tonos</h3>
+            <h3>📊 Los 4 Tonos</h3>
             <p style={{ fontSize: 13, color: palette.muted, marginBottom: 16, fontStyle: 'italic' }}>
               La misma sílaba, 4 tonos, 4 significados distintos. Toca cualquier fila.
             </p>
@@ -580,7 +580,7 @@ export default function App() {
                     <th><span className="tone-num">2</span>Sube á</th>
                     <th><span className="tone-num">3</span>Baja-sube ǎ</th>
                     <th><span className="tone-num">4</span>Cae à</th>
-                    <th>Ejemplo real</th>
+                    <th>Ejemplo</th>
                   </tr>
                 </thead>
                 <tbody>
@@ -604,13 +604,13 @@ export default function App() {
         <div className="section">
           <div className="section-label">
             <span className="num">02</span>
-            <h2>El Estudio del Arquitecto</h2>
+            <h2>SEGUNDA EXPLICACION DE LA PROFE</h2>
             <span className="icon">🖌️</span>
           </div>
           <div className="divider" />
 
           <div className="card">
-            <h3>📐 Las 3 Reglas de Oro de la Caligrafía China</h3>
+            <h3>📐 Caligrafía China: 3 Reglas</h3>
             <p style={{ fontSize: 14, color: palette.muted, marginBottom: 20, fontStyle: 'italic', lineHeight: 1.6 }}>
               Los trazos no son decorativos — son el código fuente del carácter. Si los haces en orden equivocado, el equilibrio visual se rompe.
             </p>
@@ -661,7 +661,7 @@ export default function App() {
         <div className="section">
           <div className="section-label">
             <span className="num">03</span>
-            <h2>Brújula Cultural & Semántica</h2>
+            <h2>DATOS INTERESANTES TOCADOS EN CLASE</h2>
             <span className="icon">⛩️</span>
           </div>
           <div className="divider" />
@@ -670,10 +670,10 @@ export default function App() {
             <span className="tag">Concepto Crítico · Alta Sensibilidad Cultural</span>
             <h3>面子 Miànzi — El Concepto de "Cara"</h3>
             <p>
-              En China, la reputación pública no es ego — es moneda social. Cuando alguien "pierde la cara" (diū miànzi), no es vergüenza momentánea: es daño real a su posición en la comunidad. Hacerle un comentario negativo a un chino en público, aunque tengas razón, es un error grave. Ellos sienten que pierden algo que no se recupera fácil.
+              En China, la reputación pública es algo muy delicado. Cuando alguien "pierde la cara" (diū miànzi), es un daño real a su posición en la comunidad. Hacerle un comentario negativo a un chino en público, aunque tengas razón, es un error grave. Ellos sienten que pierden algo que no se recupera fácil.
             </p>
             <p style={{ marginTop: 12, fontSize: 14, color: palette.muted, fontStyle: 'italic' }}>
-              Del cuaderno: "En China esto es muy arraigado. Significa no humillar al chino en público."
+              "En China esto es muy arraigado. Significa no humillar al chino en público."
             </p>
           </div>
 
@@ -684,11 +684,11 @@ export default function App() {
                 <strong style={{ fontFamily: 'Noto Serif SC', fontSize: 24, color: palette.gold, display: 'block', marginBottom: 10 }}>中国 Zhōngguó</strong>
                 <strong style={{ color: palette.goldLight }}>中 (zhōng)</strong> = centro / medio<br />
                 <strong style={{ color: palette.goldLight }}>国 (guó)</strong> = país / nación<br /><br />
-                Los chinos antiguos creían que estaban en el centro del mundo civilizado. No es arrogancia — es cosmología milenaria.
+                Los chinos antiguos creían que estaban en el centro del mundo civilizado.
               </p>
             </div>
             <div className="card card-jade">
-              <h3>📖 Frases de clase que vale guardar</h3>
+              <h3>📖 Frases de clase que valen la pena guardar</h3>
               {[
                 { zh: "快一点", py: "Kuài yī diǎn", es: "¡Muévase / Más rápido!" },
                 { zh: "后面",   py: "Hòu miàn",     es: "Después / Detrás" },
@@ -713,7 +713,7 @@ export default function App() {
         <div className="section">
           <div className="section-label">
             <span className="num">04</span>
-            <h2>Diccionario Interactivo</h2>
+            <h2>DICCIONARIO INTERACTIVO DE LOS EJERCICIOS HECHOS EN CLASE</h2>
             <span className="icon">🃏</span>
           </div>
           <div className="divider" />
@@ -732,7 +732,7 @@ export default function App() {
           </div>
 
           <div className="card card-gold" style={{ marginTop: 24 }}>
-            <h3>🧩 Partículas Clave — Los Atajos del Mandarín</h3>
+            <h3>🧩 Otros Datos Clave</h3>
             <div className="grid-2">
               <div>
                 <p style={{ fontSize: 13, color: palette.muted, marginBottom: 12 }}>
@@ -774,7 +774,7 @@ export default function App() {
                 {
                   dot: "🔴",
                   title: "Tarea principal — Trazos del PDF",
-                  desc: "Escribir los trazos del libro en PDF para aprenderme los 11 caracteres. Página a página, con orden de trazos correcto.",
+                  desc: "Escribir los trazos del libro en PDF para aprender los 11 caracteres. Página a página, con orden de trazos correcto.",
                   note: "Prioridad: Alta · Esta semana"
                 },
                 {
@@ -785,7 +785,7 @@ export default function App() {
                 },
                 {
                   dot: "🟡",
-                  title: "Repasar: Nombres de compañeros",
+                  title: "Repasar: Pronunciación de estas palabras:",
                   desc: "Húdié, Yīmín, Yīhàn, Yībān, Wǔfàn, Nǚtái, Wèidào, Yùdào, Yùbào, Yǔyīn",
                   note: "Del repaso de la profe Mùróng"
                 },
